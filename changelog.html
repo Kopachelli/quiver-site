@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changelog — Quiver Pro</title>
+  <meta name="description" content="What's shipped and what's coming in Quiver Pro — the paid, open-core edition for browsing, editing, syncing and managing AI coding agents' skills, MCP servers and plugins.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">
+        <img class="nav__logo" src="assets/logo.svg" alt="Quiver">
+        <span class="nav__brand-name">Quiver</span>
+        <span class="nav__brand-badge">Pro</span>
+      </a>
+      <button class="nav__toggle" aria-label="Menu" aria-expanded="false"
+        onclick="this.closest('.nav__inner').classList.toggle('is-open')">☰</button>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html#features">Features</a></li>
+        <li><a class="nav__link" href="index.html#compare">Free vs Pro</a></li>
+        <li><a class="nav__link" href="index.html#pricing">Pricing</a></li>
+        <li><a class="nav__link" href="index.html#faq">FAQ</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="https://github.com/Kopachelli/quiver">Free Edition</a>
+        <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+        <a class="btn btn--primary" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy — $39</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Changelog</span>
+          <h1 class="section__title">What's new in Quiver Pro</h1>
+          <p class="section__subtitle">A running log of features, fixes and improvements as Quiver Pro is built in the open. Subscribe by watching the <a href="https://github.com/Kopachelli/quiver">free edition repo</a>.</p>
+        </div>
+
+        <div class="stack-md" style="max-width: 760px; margin-inline: auto;">
+
+          <article class="card">
+            <span class="tag tag--pro">Unreleased</span>
+            <h2 class="card__title">v0.2.0 (Pro)</h2>
+            <p class="card__text mb-0">The first Pro build on top of the open-core foundation. Here's what's shipped so far:</p>
+
+            <div class="stack-sm" style="margin-top: 22px;">
+              <div>
+                <h3 style="font-size: var(--fs-base); margin-bottom: 6px;"><span class="accent">+</span> Open-core license layer with 14-day trial</h3>
+                <p class="card__text mb-0">Pro features now sit behind a license layer over the MIT free core. A 14-day free trial is built into the app — no card required.</p>
+              </div>
+              <div>
+                <h3 style="font-size: var(--fs-base); margin-bottom: 6px;"><span class="accent">+</span> Lemon Squeezy key activation with offline grace</h3>
+                <p class="card__text mb-0">Activate your perpetual license with a Lemon Squeezy key. An offline grace period keeps Pro working when you're not connected.</p>
+              </div>
+              <div>
+                <h3 style="font-size: var(--fs-base); margin-bottom: 6px;"><span class="accent">+</span> Keep-in-sync (auto-propagate)</h3>
+                <p class="card__text mb-0">Skills now auto-propagate across Cursor, Claude Code, Codex, Hermes, Pi and OpenCode, conflict-aware so your edits aren't clobbered.</p>
+              </div>
+              <div>
+                <h3 style="font-size: var(--fs-base); margin-bottom: 6px;"><span class="accent">+</span> Full-text search inside skill files</h3>
+                <p class="card__text mb-0">Search the contents of your skill files — not just names — to find what you need fast across every connected tool.</p>
+              </div>
+            </div>
+
+            <p class="card__text" style="margin-top: 22px; margin-bottom: 0;"><em>More Pro features are in active development — MCP server editor, frontmatter linting, markdown live preview, skill templates, import/export bundles, version history, bulk operations and the agent session monitor are on the way.</em></p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="nav__brand" href="index.html">
+            <img class="nav__logo" src="assets/logo.svg" alt="Quiver">
+            <span class="nav__brand-name">Quiver</span>
+            <span class="nav__brand-badge">Pro</span>
+          </a>
+          <p class="footer__tagline">Browse, edit, sync and manage your AI coding agents' skills, MCP servers and plugins — across Cursor, Claude Code, Codex, Hermes, Pi, and OpenCode.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#compare">Free vs Pro</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="https://github.com/Kopachelli/quiver">Free Edition</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="mailto:support@quiver.app">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="refunds.html">Refunds</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Quiver. Payments handled by Lemon Squeezy (Merchant of Record).</span>
+        <a href="https://github.com/Kopachelli/quiver">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiver Pro — Browse, edit & sync your AI coding agents' skills</title>
+  <meta name="description" content="Quiver Pro is a native Windows app to browse, edit, sync and manage skills, MCP servers and plugins across Cursor, Claude Code, Codex, Hermes, Pi, and OpenCode. One-time $39, 14-day free trial.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ====================== NAV ====================== -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">
+        <img class="nav__logo" src="assets/logo.svg" alt="Quiver">
+        <span class="nav__brand-name">Quiver</span>
+        <span class="nav__brand-badge">Pro</span>
+      </a>
+      <button class="nav__toggle" aria-label="Menu" aria-expanded="false"
+        onclick="this.closest('.nav__inner').classList.toggle('is-open')">☰</button>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html#features">Features</a></li>
+        <li><a class="nav__link" href="index.html#compare">Free vs Pro</a></li>
+        <li><a class="nav__link" href="index.html#pricing">Pricing</a></li>
+        <li><a class="nav__link" href="index.html#faq">FAQ</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="https://github.com/Kopachelli/quiver">Free Edition</a>
+        <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+        <a class="btn btn--primary" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy — $39</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====================== HERO ====================== -->
+  <header class="hero">
+    <div class="container">
+      <span class="hero__eyebrow">Native Windows app · 6 agents, one workspace</span>
+      <h1 class="hero__title">Manage your AI agents' skills in one place</h1>
+      <p class="hero__subtitle">
+        Quiver Pro lets you browse, edit, sync and organize the skills, MCP servers and
+        plugins that power Cursor, Claude Code, Codex, Hermes, Pi, and OpenCode — without
+        digging through scattered config folders.
+      </p>
+      <div class="hero__actions">
+        <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+        <a class="btn btn--primary btn--lg" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy Quiver Pro — $39</a>
+        <a class="btn btn--secondary btn--lg" href="index.html#pricing">Start free trial</a>
+      </div>
+      <p class="hero__note">14-day free trial built in · no card required · one-time purchase</p>
+    </div>
+  </header>
+
+  <!-- ====================== SUPPORTED TOOLS ====================== -->
+  <section class="section section--tight section--alt" id="tools">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">Works where you work</span>
+        <h2 class="section__title">One app for all six agents</h2>
+        <p class="section__subtitle">
+          Quiver reads each tool's real on-disk assets, so what you see in the app is
+          exactly what your agents use.
+        </p>
+      </div>
+      <div class="grid grid--3">
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">▢</span>
+          <h3 class="card__title">Cursor</h3>
+          <p class="card__text">Browse and edit the skills your Cursor workspace relies on.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">◆</span>
+          <h3 class="card__title">Claude Code</h3>
+          <p class="card__text">Manage SKILL.md files, metadata and MCP servers in one view.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">◷</span>
+          <h3 class="card__title">Codex</h3>
+          <p class="card__text">Keep your Codex assets discoverable and in order.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">⬡</span>
+          <h3 class="card__title">Hermes</h3>
+          <p class="card__text">Edit and organize Hermes skills alongside the rest.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">◐</span>
+          <h3 class="card__title">Pi</h3>
+          <p class="card__text">A single place to review and tidy Pi's configuration.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">▣</span>
+          <h3 class="card__title">OpenCode</h3>
+          <p class="card__text">Bring OpenCode's skills into the same unified catalog.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PRO FEATURES ====================== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">What Pro adds</span>
+        <h2 class="section__title">Power tools for serious agent setups</h2>
+        <p class="section__subtitle">
+          Everything in the free edition, plus the features that turn Quiver into a real
+          workbench for your skills and servers.
+        </p>
+      </div>
+      <div class="grid grid--3">
+
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">⟳</span>
+          <span class="tag tag--pro">Pro</span>
+          <h3 class="card__title">Keep-in-sync</h3>
+          <p class="card__text">
+            Maintain one skill once and auto-propagate it across every tool. Quiver is
+            conflict-aware, so it flags differences instead of silently overwriting.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">⌕</span>
+          <span class="tag tag--pro">Pro</span>
+          <h3 class="card__title">Full-text search</h3>
+          <p class="card__text">
+            Search inside the contents of your skill files, not just their names — find the
+            exact instruction or snippet across every agent in seconds.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">⚙</span>
+          <span class="tag tag--pro">Pro</span>
+          <h3 class="card__title">MCP server editor</h3>
+          <p class="card__text">
+            Add, edit and remove MCP servers in a proper editor, and run a connection test
+            to confirm a server actually responds before you rely on it.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">⏱</span>
+          <span class="tag tag--pro">Pro</span>
+          <h3 class="card__title">Skill version history</h3>
+          <p class="card__text">
+            Quiver keeps prior versions of your skill files so you can review what changed
+            and roll back when an edit doesn't work out.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">▦</span>
+          <span class="tag tag--pro">Pro</span>
+          <h3 class="card__title">Agent session monitor</h3>
+          <p class="card__text">
+            A tray monitor that keeps an eye on running agent sessions, so you have visibility
+            into what's active without leaving your other work.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">◫</span>
+          <span class="tag tag--pro">Pro</span>
+          <h3 class="card__title">Templates &amp; bundles</h3>
+          <p class="card__text">
+            Start from skill templates and a snippet library, then import or export skill
+            bundles as .zip to back up or share complete setups.
+          </p>
+        </div>
+
+      </div>
+      <p class="text-center muted" style="margin-top: 40px;">
+        Plus frontmatter linting, markdown live preview, and bulk operations.
+        <a href="index.html#compare">See the full comparison →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================== FREE VS PRO HIGHLIGHT ====================== -->
+  <section class="section section--alt" id="compare">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">Free vs Pro</span>
+        <h2 class="section__title">Start free, upgrade when you need more</h2>
+        <p class="section__subtitle">
+          The free edition is open source and covers everyday browsing and editing. Pro
+          unlocks sync, search and the heavier workflow tools.
+        </p>
+      </div>
+      <div class="compare-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th class="compare__feature">Feature</th>
+              <th class="compare__col">Free</th>
+              <th class="compare__col compare__col--pro">Pro</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="compare__feature">Catalog discovery across all 6 tools</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">3-pane Fluent browser &amp; SKILL.md editor</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">One-time cross-tool skill copy</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Keep-in-sync (auto-propagate skills)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Full-text search inside skill files</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">MCP server editor (with connection test)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Skill version history</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Agent session monitor (tray)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-center" style="margin-top: 32px;">
+        <a class="btn btn--secondary" href="pricing.html">See full Free vs Pro &amp; pricing</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================== PRICING ====================== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">Pricing</span>
+        <h2 class="section__title">One purchase. Yours to keep.</h2>
+        <p class="section__subtitle">
+          No subscription. Buy once, use it on up to 3 machines, and get a year of updates.
+        </p>
+      </div>
+      <div class="grid grid--3">
+        <div></div>
+        <div class="card price price--featured">
+          <span class="tag tag--pro" style="align-self: center;">Quiver Pro</span>
+          <div class="price__amount"><s>$39</s>$29</div>
+          <div class="price__period">one-time · early-bird launch price</div>
+          <ul class="stack-sm" style="list-style: none; padding: 0; margin: 24px 0; text-align: left;">
+            <li><span class="compare__yes">✓</span> &nbsp;Perpetual license — no subscription</li>
+            <li><span class="compare__yes">✓</span> &nbsp;1 year of updates included</li>
+            <li><span class="compare__yes">✓</span> &nbsp;Use on up to 3 machines</li>
+            <li><span class="compare__yes">✓</span> &nbsp;14-day free trial, no card required</li>
+            <li><span class="compare__yes">✓</span> &nbsp;Code-signed builds &amp; auto-update</li>
+          </ul>
+          <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+          <a class="btn btn--primary btn--lg btn--block" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy Quiver Pro</a>
+          <p class="dim" style="margin: 16px 0 0; font-size: var(--fs-xs);">
+            Secure checkout via Lemon Squeezy · 14-day refund window
+          </p>
+        </div>
+        <div></div>
+      </div>
+      <p class="text-center muted" style="margin-top: 28px;">
+        A team tier with cloud features is coming later. See the
+        <a href="pricing.html">full pricing page</a> for details.
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================== FAQ ====================== -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">FAQ</span>
+        <h2 class="section__title">Questions, answered</h2>
+      </div>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Is there a free trial?</summary>
+          <p class="faq__answer">
+            Yes — a 14-day free trial is built into the app, no card required. Download,
+            install, and use the full Pro feature set during the trial.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary>What's the difference between the free and Pro editions?</summary>
+          <p class="faq__answer">
+            The free edition is open source (MIT) and covers catalog discovery, the 3-pane
+            browser, the SKILL.md editor, basic create/rename/delete, and a one-time
+            cross-tool copy. Pro adds keep-in-sync, full-text search, the MCP server editor,
+            version history, the tray session monitor, and more. See the
+            <a href="index.html#compare">comparison</a> for the full list.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary>Is this a subscription?</summary>
+          <p class="faq__answer">
+            No. Quiver Pro is a one-time purchase of $39 (currently discounted for launch).
+            It includes one year of updates and can be used on up to 3 machines. A
+            subscription-based team tier with cloud features is planned for later.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary>How do payments and refunds work?</summary>
+          <p class="faq__answer">
+            Payments are handled by Lemon Squeezy as the Merchant of Record, which manages
+            VAT and refunds for you. There's a 14-day refund window — see the
+            <a href="refunds.html">refund policy</a> for details.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary>Which platforms are supported?</summary>
+          <p class="faq__answer">
+            Quiver is a native Windows app. It works with assets for Cursor, Claude Code,
+            Codex, Hermes, Pi, and OpenCode.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary>Will the app overwrite my existing skills?</summary>
+          <p class="faq__answer">
+            Quiver works directly with your real on-disk files. Keep-in-sync is
+            conflict-aware — it surfaces differences for you to resolve rather than silently
+            overwriting, and Pro's version history lets you roll back edits.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary>What happens after my year of updates ends?</summary>
+          <p class="faq__answer">
+            Your license is perpetual — the version you have keeps working. The one year of
+            updates covers the new features and fixes released during that period.
+          </p>
+        </details>
+      </div>
+      <p class="text-center muted" style="margin-top: 40px;">
+        Want to see what's shipped? Read the <a href="changelog.html">changelog</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================== FINAL CTA ====================== -->
+  <section class="section section--tight">
+    <div class="container text-center">
+      <h2 class="section__title">Bring order to your agents' skills</h2>
+      <p class="section__subtitle" style="max-width: 52ch; margin: 0 auto 32px;">
+        Try Quiver Pro free for 14 days. No card, no subscription — just a faster way to
+        manage everything your AI coding agents depend on.
+      </p>
+      <div class="hero__actions">
+        <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+        <a class="btn btn--primary btn--lg" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy Quiver Pro — $39</a>
+        <a class="btn btn--ghost btn--lg" href="https://github.com/Kopachelli/quiver">Get the Free Edition</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="nav__brand" href="index.html">
+            <img class="nav__logo" src="assets/logo.svg" alt="Quiver">
+            <span class="nav__brand-name">Quiver</span>
+            <span class="nav__brand-badge">Pro</span>
+          </a>
+          <p class="footer__tagline">Browse, edit, sync and manage your AI coding agents' skills, MCP servers and plugins — across Cursor, Claude Code, Codex, Hermes, Pi, and OpenCode.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#compare">Free vs Pro</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="https://github.com/Kopachelli/quiver">Free Edition</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="mailto:support@quiver.app">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="refunds.html">Refunds</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Quiver. Payments handled by Lemon Squeezy (Merchant of Record).</span>
+        <a href="https://github.com/Kopachelli/quiver">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

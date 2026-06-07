@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — Quiver Pro</title>
+  <meta name="description" content="Quiver Pro pricing: a one-time $39 perpetual license (early-bird $29). Includes 1 year of updates, use on up to 3 machines, and a 14-day free trial — no card required.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">
+        <img class="nav__logo" src="assets/logo.svg" alt="Quiver">
+        <span class="nav__brand-name">Quiver</span>
+        <span class="nav__brand-badge">Pro</span>
+      </a>
+      <button class="nav__toggle" aria-label="Menu" aria-expanded="false"
+        onclick="this.closest('.nav__inner').classList.toggle('is-open')">☰</button>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="index.html#features">Features</a></li>
+        <li><a class="nav__link" href="index.html#compare">Free vs Pro</a></li>
+        <li><a class="nav__link" href="index.html#pricing">Pricing</a></li>
+        <li><a class="nav__link" href="index.html#faq">FAQ</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="https://github.com/Kopachelli/quiver">Free Edition</a>
+        <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+        <a class="btn btn--primary" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy — $39</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / PRICE CARD ===================== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">Pricing</span>
+        <h1 class="section__title">One price. Yours forever.</h1>
+        <p class="section__subtitle">Buy Quiver Pro once. No subscription, no lock-in — just a perpetual license and a year of updates. Try everything free for 14 days first.</p>
+      </div>
+
+      <div class="grid" style="max-width: 520px; margin-inline: auto;">
+        <div class="card price price--featured">
+          <span class="tag tag--pro">Early bird</span>
+          <div class="price__amount"><s>$39</s>$29</div>
+          <div class="price__period">one-time payment · perpetual license</div>
+
+          <ul class="stack-sm" style="list-style: none; margin: 28px 0 0; padding: 0; text-align: left;">
+            <li><span class="compare__yes">✓</span> &nbsp;Every Pro feature, unlocked</li>
+            <li><span class="compare__yes">✓</span> &nbsp;1 year of updates included</li>
+            <li><span class="compare__yes">✓</span> &nbsp;Then optional ~$19/yr to keep updating</li>
+            <li><span class="compare__yes">✓</span> &nbsp;Use on up to 3 machines</li>
+            <li><span class="compare__yes">✓</span> &nbsp;14-day free trial — no card required</li>
+            <li><span class="compare__yes">✓</span> &nbsp;14-day refund window</li>
+          </ul>
+
+          <div style="margin-top: 28px;">
+            <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+            <a class="btn btn--primary btn--lg btn--block" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy Quiver Pro</a>
+          </div>
+          <p class="dim" style="margin: 16px 0 0; font-size: var(--fs-xs);">Early-bird launch pricing — $29 at launch, then $39. Payments and VAT handled by Lemon Squeezy (Merchant of Record).</p>
+        </div>
+      </div>
+
+      <p class="text-center muted" style="margin-top: 28px; font-size: var(--fs-sm);">
+        Not sure yet? The 14-day trial is built right into the app — install, explore every Pro feature, no card needed.
+        Prefer the basics? The <a href="https://github.com/Kopachelli/quiver">free MIT edition</a> stays free forever.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== FREE VS PRO MATRIX ===================== -->
+  <section class="section section--alt" id="compare">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">Free vs Pro</span>
+        <h2 class="section__title">Everything in the box</h2>
+        <p class="section__subtitle">The free edition is genuinely useful on its own. Pro adds sync, search, editing power, and the workflow tools that save serious time.</p>
+      </div>
+
+      <div class="compare-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th class="compare__feature">Feature</th>
+              <th class="compare__col">Free</th>
+              <th class="compare__col compare__col--pro">Pro</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="compare__feature">Catalog discovery across all 6 tools</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">3-pane Fluent browser</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">SKILL.md editor with autosave</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">New / Rename / Delete / Edit metadata</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">One-time cross-tool skill copy</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Light / dark themes</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Live refresh</td>
+              <td class="compare__col"><span class="compare__yes">✓</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Keep-in-sync (auto-propagate skills, conflict-aware)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Full-text search inside skill files</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">MCP server editor (with connection test)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Skill templates &amp; snippet library</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Frontmatter linting</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Markdown live preview</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Import / export skill bundles (.zip)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Skill version history</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Bulk operations</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Agent session monitor (tray)</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Priority support</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Code-signed builds</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">Auto-update</td>
+              <td class="compare__col"><span class="compare__no">—</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__yes">✓</span></td>
+            </tr>
+            <tr>
+              <td class="compare__feature">License</td>
+              <td class="compare__col"><span class="compare__val">MIT, free forever</span></td>
+              <td class="compare__col compare__col--pro"><span class="compare__val">One-time $39</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEAM & CLOUD NOTE ===================== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="card" style="max-width: 760px; margin-inline: auto; text-align: center;">
+        <span class="tag tag--pro" style="align-self: center;">Coming later</span>
+        <h3 class="card__title" style="font-size: var(--fs-xl);">Team &amp; cloud tier</h3>
+        <p class="card__text">A subscription tier with team licensing and cloud features (shared skill libraries, org-wide sync, and more) is on the roadmap. The one-time Pro license you buy today stays a perpetual desktop license — the team tier will be a separate, optional add-on when it lands.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">FAQ</span>
+        <h2 class="section__title">Pricing questions</h2>
+        <p class="section__subtitle">Everything about the trial, the license, updates, and refunds.</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq__item">
+          <summary>How does the free trial work?</summary>
+          <p class="faq__answer">A 14-day free trial is built directly into the app — no credit card required. Install Quiver, and you get full access to every Pro feature for 14 days. When the trial ends, the app drops back to the free edition's feature set; nothing is deleted and you can buy a license at any time to unlock Pro again.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Is this a one-time payment or a subscription?</summary>
+          <p class="faq__answer">It's a one-time payment for a perpetual license. You pay once (currently early-bird pricing of $29, $39 after launch) and Quiver Pro is yours to keep and use forever on the version line you're licensed for.</p>
+        </details>
+        <details class="faq__item">
+          <summary>What does "perpetual license with 1 year of updates" mean?</summary>
+          <p class="faq__answer">Your purchase includes one year of updates from the date you buy. After that year, the app keeps working forever — you simply stop receiving new feature updates unless you renew. Renewal is optional and runs about $19/year; you never lose access to the version you already have.</p>
+        </details>
+        <details class="faq__item">
+          <summary>How many machines can I use one license on?</summary>
+          <p class="faq__answer">One license activates on up to 3 machines — for example your desktop, laptop, and a work PC. You can manage and de-activate machines through your license, so moving to a new computer is straightforward.</p>
+        </details>
+        <details class="faq__item">
+          <summary>What's your refund policy?</summary>
+          <p class="faq__answer">There's a 14-day refund window. If Quiver Pro isn't right for you, request a refund within 14 days of purchase and you'll get your money back. Refunds are processed by Lemon Squeezy, our Merchant of Record, who also handles VAT and sales tax.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Who handles payment and taxes?</summary>
+          <p class="faq__answer">Payments are processed by Lemon Squeezy as Merchant of Record. That means they handle global VAT and sales tax, secure checkout, and refunds on our behalf, so your receipt and tax handling are taken care of automatically.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Is there a team or cloud plan?</summary>
+          <p class="faq__answer">A subscription-based team &amp; cloud tier with shared libraries and org-wide sync is coming later. For now, the one-time Pro license covers individual use on up to 3 machines. When the team tier launches it will be a separate, optional offering.</p>
+        </details>
+        <details class="faq__item">
+          <summary>What if I just want the free edition?</summary>
+          <p class="faq__answer">The free edition is MIT-licensed and free forever. It includes catalog discovery across all 6 tools, the 3-pane browser, the SKILL.md editor with autosave, basic file operations, one-time cross-tool copy, and themes. Grab it on <a href="https://github.com/Kopachelli/quiver">GitHub</a> any time.</p>
+        </details>
+      </div>
+
+      <div class="text-center" style="margin-top: 48px;">
+        <!-- TODO(human): replace with the real Lemon Squeezy checkout URL -->
+        <a class="btn btn--primary btn--lg" href="https://quiver.lemonsqueezy.com/buy/quiver-pro">Buy Quiver Pro</a>
+        <p class="dim" style="margin-top: 14px; font-size: var(--fs-sm);">Or start the 14-day free trial inside the app — no card required.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="nav__brand" href="index.html">
+            <img class="nav__logo" src="assets/logo.svg" alt="Quiver">
+            <span class="nav__brand-name">Quiver</span>
+            <span class="nav__brand-badge">Pro</span>
+          </a>
+          <p class="footer__tagline">Browse, edit, sync and manage your AI coding agents' skills, MCP servers and plugins — across Cursor, Claude Code, Codex, Hermes, Pi, and OpenCode.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#compare">Free vs Pro</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="https://github.com/Kopachelli/quiver">Free Edition</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="mailto:support@quiver.app">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="refunds.html">Refunds</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Quiver. Payments handled by Lemon Squeezy (Merchant of Record).</span>
+        <a href="https://github.com/Kopachelli/quiver">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
